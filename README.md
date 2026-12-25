@@ -129,20 +129,23 @@ my-vault/
 
 ## 自动处理流水线
 
-```mermaid
-flowchart LR
-  V["视频/音频链接"] --> VD["video-downloader"]
-  VD -->|"字幕缺失或为空"| TR["local-audio-transcriber"]
-  VD -->|"已有原生字幕"| SP["subtitle-proofreader"]
-  LA["本地音视频文件"] --> TR
-  TR --> SP
-  SP --> RAW["raw/（保留原件 + 校对稿）"]
-  IMG["图片/截图/扫描 PDF"] --> OCR["image-ocr"]
-  OCR --> RAW
-  DOC["文章/论文/Markdown"] --> RAW
-  RAW --> WM["wiki-maintain"]
-  WM --> WIKI["wiki/（sources · topics · entities · analyses · decisions）"]
-  WIKI --> KB["scripts/kb.py rebuild / lint / stats"]
+```text
+1. 输入素材 → 自动处理（.agents/skills/）
+   ├── 视频 / 音频链接
+   │     └─ video-downloader
+   │          ├── 已有原生字幕 ──▶ subtitle-proofreader
+   │          └── 字幕缺失/为空 ──▶ local-audio-transcriber ──▶ subtitle-proofreader
+   ├── 本地音视频文件
+   │     └─ local-audio-transcriber ──▶ subtitle-proofreader
+   ├── 图片 / 截图 / 扫描 PDF
+   │     └─ image-ocr（RapidOCR / PaddleOCR + 模型视觉兜底）
+   └── 文章 / 论文 / Markdown
+         └─ 直接保留原件
+
+2. 归档与编译（wiki-maintain）
+   └─ 写入 raw/（保留原件与提取稿）
+        └─ 编译更新 wiki/（sources · topics · entities · analyses · decisions）
+             └─ 运行 scripts/kb.py rebuild / lint / stats
 ```
 
 ## 技能参考（Reference）
