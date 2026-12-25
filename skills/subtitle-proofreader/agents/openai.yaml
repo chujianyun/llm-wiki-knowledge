@@ -1,0 +1,7 @@
+interface:
+  display_name: "Subtitle Proofreader"
+  short_description: "校对 SRT/VTT 字幕与逐字稿，锁定时间轴并支持知识库自定义词典"
+  default_prompt: "Use $subtitle-proofreader to proofread this subtitle or transcript file without changing timestamps."
+
+policy:
+  allow_implicit_invocation: true

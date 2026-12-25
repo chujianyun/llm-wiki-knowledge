@@ -1,0 +1,7 @@
+interface:
+  display_name: "Wiki Maintain"
+  short_description: "执行 LLM Wiki 多模态入库、带出处问答回流与健康巡检"
+  default_prompt: "Use $wiki-maintain to ingest this material into the wiki, answer with citations, or run a lint check."
+
+policy:
+  allow_implicit_invocation: true

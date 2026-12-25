@@ -1,0 +1,30 @@
+{
+  "name": "llm-wiki-knowledge",
+  "version": "1.0.0",
+  "description": "Karpathy-style LLM Wiki starter kit with a guided /setup-llm-wiki wizard and multimodal knowledge-processing skills (video download, local transcription, subtitle proofreading, image OCR, and daily wiki maintenance).",
+  "author": {
+    "name": "chujianyun",
+    "url": "https://github.com/chujianyun"
+  },
+  "homepage": "https://github.com/chujianyun/llm-wiki-knowledge",
+  "repository": "https://github.com/chujianyun/llm-wiki-knowledge",
+  "license": "MIT",
+  "keywords": [
+    "llm-wiki",
+    "knowledge-base",
+    "obsidian",
+    "skills",
+    "whisper",
+    "ocr",
+    "video-downloader",
+    "subtitle-proofreader"
+  ],
+  "skills": [
+    "./skills/setup-llm-wiki",
+    "./skills/wiki-maintain",
+    "./skills/video-downloader",
+    "./skills/local-audio-transcriber",
+    "./skills/subtitle-proofreader",
+    "./skills/image-ocr"
+  ]
+}

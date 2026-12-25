@@ -1,0 +1,7 @@
+interface:
+  display_name: "Video Downloader"
+  short_description: "下载 YouTube/B站/抖音/小红书/X/钉钉视频与字幕"
+  default_prompt: "Use $video-downloader to download this video and available subtitles."
+
+policy:
+  allow_implicit_invocation: true

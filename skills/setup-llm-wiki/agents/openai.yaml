@@ -1,0 +1,7 @@
+interface:
+  display_name: "Setup LLM Wiki"
+  short_description: "引导初始化 LLM Wiki 知识库，安装 kb.py 并打包自动知识处理技能到 .agents/skills"
+  default_prompt: "Use /setup-llm-wiki to initialize a knowledge base and bundle the processing skills into .agents/skills."
+
+policy:
+  allow_implicit_invocation: false

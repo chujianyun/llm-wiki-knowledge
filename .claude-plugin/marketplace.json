@@ -1,0 +1,25 @@
+{
+  "name": "llm-wiki-knowledge",
+  "owner": {
+    "name": "chujianyun",
+    "url": "https://github.com/chujianyun"
+  },
+  "description": "Karpathy-style LLM Wiki starter kit and multimodal knowledge-processing skills.",
+  "plugins": [
+    {
+      "name": "llm-wiki-knowledge",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "Guided /setup-llm-wiki wizard plus bundled multimodal ingestion and wiki maintenance skills.",
+      "category": "productivity",
+      "keywords": [
+        "llm-wiki",
+        "knowledge-base",
+        "obsidian",
+        "whisper",
+        "ocr",
+        "subtitles"
+      ]
+    }
+  ]
+}
